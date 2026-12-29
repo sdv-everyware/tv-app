@@ -59,7 +59,7 @@ module.exports = function (msg, { key, C, FONT, authoring }) {
   text(root, 'Ribbon heading', 96, 620, 600, 34, 'Your home', 28, FONT.semibold, C.white);
   const ribbon = frame(root, '#tv/cards', 96, 664, 1728, CARD_H + LIFT, { frameMaskDisabled: false });
   const kinds = ['toggle', 'slider', 'segmented', 'stepper'];
-  kinds.forEach((k, i) => instance(ribbon, `#tv/cards/preview-${i + 1}`, i * (CARD_W + GAP), i === 0 ? 0 : LIFT, variant('#tile', `kind=${k}, state=default`)));
+  kinds.forEach((k, i) => instance(ribbon, `#tv/cards/preview-${i + 1}`, i * (CARD_W + GAP), i === 0 ? 0 : LIFT, variant('#tile', `kind=${k}, state=default, size=regular`)));
 
   // ---- the bottom row: round buttons
   const button = icon => variant('#icon-button', `kind=tonal, state=default, icon=${icon}, size=regular`);
